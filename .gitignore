@@ -1,0 +1,6 @@
+/textures/**/*.png
+/textures/**/*.jpg
+/textures/**/*.tga
+
+/sounds/**/*.fsb
+/sounds/**/*.ogg
